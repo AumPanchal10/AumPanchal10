@@ -354,7 +354,7 @@ Engineering areas and tooling I am actively deepening.
 ### Recently Updated Public Repositories
 
 <!--RECENT_REPOS:START-->
-- [**SlingIt**](https://github.com/AumPanchal10/SlingIt) — Angry Birds 3 Game Gestures based · TypeScript · updated 2026-12-20
+- [**SlingIt**](https://github.com/AumPanchal10/SlingIt) — Angry Birds 3 Game Gestures based · TypeScript · updated 2026-12-24
 - [**NewsBot**](https://github.com/AumPanchal10/NewsBot) — Daily AI Updates Automation · TypeScript · updated 2026-12-20
 - [**TutionAds**](https://github.com/AumPanchal10/TutionAds) — Advertisement for Tutions · TypeScript · updated 2026-11-12
 - [**CryptoWeather-Nexus**](https://github.com/AumPanchal10/CryptoWeather-Nexus) — 🌐 A modern multi-page dashboard combining real-time weather, cryptocurrency data, and WebSocket-powered alerts — built with Next.js & deployed publicly. · TypeScript · updated 2026-11-04
