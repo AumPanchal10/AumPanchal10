@@ -3,18 +3,18 @@
   <rect x="0.5" y="0.5" width="799" height="189" rx="12" fill="#0D1117" stroke="#30363D"/>
   <text x="28" y="38" font-size="18" font-weight="700" fill="#84CC16">LeetCode Progress</text>
   <text x="772" y="38" text-anchor="end" font-size="13" fill="#8B949E">@aumpanchal</text>
-  <text x="28" y="108" font-size="52" font-weight="700" fill="#E6EDF3">190</text>
+  <text x="28" y="108" font-size="52" font-weight="700" fill="#E6EDF3">191</text>
   <text x="28" y="136" font-size="14" fill="#8B949E">problems solved</text>
   <text x="300" y="83" font-size="14" fill="#00b8a3" font-weight="600">Easy</text>
   <rect x="380" y="74" width="270" height="10" rx="5" fill="#21262d"/>
-  <rect x="380" y="74" width="16.8" height="10" rx="5" fill="#00b8a3"><animate attributeName="width" from="0" to="16.8" dur="1.0s" begin="0.00s" fill="freeze"/></rect>
-  <text x="772" y="83" font-size="13" text-anchor="end" fill="#8B949E">61 / 982</text>
+  <rect x="380" y="74" width="17.0" height="10" rx="5" fill="#00b8a3"><animate attributeName="width" from="0" to="17.0" dur="1.0s" begin="0.00s" fill="freeze"/></rect>
+  <text x="772" y="83" font-size="13" text-anchor="end" fill="#8B949E">62 / 983</text>
   <text x="300" y="121" font-size="14" fill="#ffc01e" font-weight="600">Medium</text>
   <rect x="380" y="112" width="270" height="10" rx="5" fill="#21262d"/>
   <rect x="380" y="112" width="13.8" height="10" rx="5" fill="#ffc01e"><animate attributeName="width" from="0" to="13.8" dur="1.0s" begin="0.15s" fill="freeze"/></rect>
-  <text x="772" y="121" font-size="13" text-anchor="end" fill="#8B949E">111 / 2166</text>
+  <text x="772" y="121" font-size="13" text-anchor="end" fill="#8B949E">111 / 2168</text>
   <text x="300" y="159" font-size="14" fill="#ef4743" font-weight="600">Hard</text>
   <rect x="380" y="150" width="270" height="10" rx="5" fill="#21262d"/>
   <rect x="380" y="150" width="4.8" height="10" rx="5" fill="#ef4743"><animate attributeName="width" from="0" to="4.8" dur="1.0s" begin="0.30s" fill="freeze"/></rect>
-  <text x="772" y="159" font-size="13" text-anchor="end" fill="#8B949E">18 / 1003</text>
+  <text x="772" y="159" font-size="13" text-anchor="end" fill="#8B949E">18 / 1005</text>
 </svg>
